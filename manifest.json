@@ -1,0 +1,43 @@
+{
+  "manifest_version": 3,
+  "name": "VeriFood — Global Ingredient & Provenance Checker",
+  "version": "2.0.0",
+  "description": "Inspect food ingredients, jurisdiction-specific regulatory disclosures, provenance, and Open Food Facts records directly in Chrome.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "declarativeNetRequestWithHostAccess"
+  ],
+  "host_permissions": [
+    "https://world.openfoodfacts.org/*",
+    "https://search.openfoodfacts.org/*"
+  ],
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "off_user_agent",
+        "enabled": true,
+        "path": "rules/off-headers.json"
+      }
+    ]
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_popup": "src/app/popup/popup.html",
+    "default_title": "VeriFood Ingredient & Provenance Check",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "background": {
+    "service_worker": "src/app/background/service-worker.js",
+    "type": "module"
+  }
+}

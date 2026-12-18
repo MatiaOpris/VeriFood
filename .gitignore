@@ -1,0 +1,11 @@
+# Chrome generated files when loading unpacked extension
+_metadata/
+
+# OS & editor files
+.DS_Store
+*.swp
+*.swo
+
+# Node dependencies / logs
+node_modules/
+npm-debug.log*

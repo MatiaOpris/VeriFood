@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": {
+      "type": "modifyHeaders",
+      "requestHeaders": [
+        {
+          "header": "User-Agent",
+          "operation": "append",
+          "value": " VeriFood/2.0 (verifood.contact@gmail.com)"
+        }
+      ]
+    },
+    "condition": {
+      "urlFilter": "*://*.openfoodfacts.org/*",
+      "resourceTypes": [
+        "xmlhttprequest",
+        "other"
+      ]
+    }
+  }
+]
