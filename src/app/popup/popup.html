@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VeriFood v2 — Food Transparency</title>
+  <script src="theme-init.js"></script>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="vf-shell">
+    <!-- 1. Compact Brand Header & Controls -->
+    <header class="vf-header">
+      <div class="vf-brand">
+        <div class="vf-logo-wrap">
+          <img src="/icons/icon48.png" alt="VeriFood logo" class="vf-logo" />
+        </div>
+        <div class="vf-brand-text">
+          <div class="vf-brand-row">
+            <h1 class="vf-title">VeriFood</h1>
+            <span class="vf-version">v2</span>
+          </div>
+          <p class="vf-subtitle">Food Transparency</p>
+        </div>
+      </div>
+
+      <div class="vf-header-controls">
+        <label class="vf-badge-switch" title="Show floating summary badge on scanned page">
+          <input type="checkbox" id="badgeToggle" checked aria-label="Show floating page badge" />
+          <span class="vf-switch-track" aria-hidden="true">
+            <span class="vf-switch-thumb"></span>
+          </span>
+          <span class="vf-switch-label">Badge</span>
+        </label>
+
+        <button
+          id="themeToggle"
+          class="vf-icon-btn"
+          type="button"
+          aria-label="Toggle color theme"
+          title="Switch theme"
+        >
+          <svg class="vf-icon vf-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2"></path>
+            <path d="M12 20v2"></path>
+            <path d="m4.93 4.93 1.41 1.41"></path>
+            <path d="m17.66 17.66 1.41 1.41"></path>
+            <path d="M2 12h2"></path>
+            <path d="M20 12h2"></path>
+            <path d="m6.34 17.66-1.41 1.41"></path>
+            <path d="m19.07 4.93-1.41 1.41"></path>
+          </svg>
+          <svg class="vf-icon vf-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Scrollable Main Workspace -->
+    <div class="vf-body">
+      <!-- 2 & 3. Active Page Analysis Status & Rescan Current Page -->
+      <section id="activePageBar" class="vf-page-bar" aria-live="polite">
+        <div class="vf-page-info">
+          <span id="pageStatusDot" class="vf-status-dot vf-dot-scanning" aria-hidden="true"></span>
+          <div class="vf-page-copy">
+            <div id="pageStatusKicker" class="vf-page-kicker">Analyzing current page</div>
+            <div id="pageProductName" class="vf-page-title">Scanning open tab...</div>
+          </div>
+        </div>
+        <button id="rescanBtn" class="vf-rescan-btn" type="button" title="Rescan the active browser tab">
+          <svg class="vf-rescan-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"></path>
+            <path d="M21 3v5h-5"></path>
+          </svg>
+          <span id="rescanBtnLabel">Rescan current page</span>
+        </button>
+      </section>
+
+      <!-- Compact Regulatory Market Selector & Confidence Indicator -->
+      <section id="marketCard" class="vf-market-card" aria-label="Regulatory market">
+        <button
+          id="marketSummaryBtn"
+          class="vf-market-trigger"
+          type="button"
+          aria-expanded="false"
+          aria-controls="marketDropdown"
+        >
+          <div class="vf-market-left">
+            <span class="vf-market-kicker">Regulatory Market</span>
+            <span id="marketValueLabel" class="vf-market-value">Detecting...</span>
+          </div>
+          <div class="vf-market-right">
+            <span id="marketStatusPill" class="vf-chip vf-chip-neutral">Auto-detected</span>
+            <svg class="vf-chevron vf-market-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m6 9 6 6 6-6"></path>
+            </svg>
+          </div>
+        </button>
+
+        <div id="marketDropdown" class="vf-market-dropdown hidden">
+          <p class="vf-market-help">
+            Determines which food regulations are used to evaluate this product.
+          </p>
+          <p id="marketReasonText" class="vf-market-reason"></p>
+          <div class="vf-market-options" role="radiogroup" aria-label="Select regulatory market">
+            <button type="button" class="vf-market-option" data-market="EU">
+              <span>European Union (EU)</span>
+              <span class="vf-market-opt-code">EU</span>
+            </button>
+            <button type="button" class="vf-market-option" data-market="UK">
+              <span>United Kingdom (UK)</span>
+              <span class="vf-market-opt-code">UK</span>
+            </button>
+            <button type="button" class="vf-market-option" data-market="US">
+              <span>United States (US)</span>
+              <span class="vf-market-opt-code">US</span>
+            </button>
+            <button type="button" class="vf-market-option" data-market="AUTO">
+              <span>Automatic detection</span>
+              <span class="vf-market-opt-code">Auto</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Manual Barcode / Product Name Search -->
+      <section class="vf-search-card" aria-label="Manual product lookup">
+        <div class="vf-mode-tabs" role="tablist" aria-label="Search mode">
+          <button
+            id="modeBarcodeBtn"
+            class="vf-mode-tab is-active"
+            type="button"
+            role="tab"
+            aria-selected="true"
+            data-mode="barcode"
+          >
+            <svg class="vf-tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <path d="M3 5v14"></path>
+              <path d="M8 5v14"></path>
+              <path d="M12 5v14"></path>
+              <path d="M17 5v14"></path>
+              <path d="M21 5v14"></path>
+            </svg>
+            <span>Barcode</span>
+            <span class="vf-tab-tier">Tier 2</span>
+          </button>
+          <button
+            id="modeNameBtn"
+            class="vf-mode-tab"
+            type="button"
+            role="tab"
+            aria-selected="false"
+            data-mode="name"
+          >
+            <svg class="vf-tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <path d="m21 21-4.3-4.3"></path>
+            </svg>
+            <span>Product Name</span>
+            <span class="vf-tab-tier">Tier 3</span>
+          </button>
+        </div>
+
+        <label id="searchInputLabel" class="vf-search-label" for="searchInput">
+          Enter product barcode
+        </label>
+
+        <form id="searchForm" class="vf-search-form" novalidate>
+          <div class="vf-input-wrap">
+            <input
+              type="text"
+              id="searchInput"
+              class="vf-search-input"
+              placeholder="e.g. 8000500390306"
+              inputmode="numeric"
+              autocomplete="off"
+              spellcheck="false"
+              aria-label="Enter product barcode"
+              aria-describedby="searchHint searchValidation"
+            />
+            <button
+              id="clearSearchBtn"
+              class="vf-clear-btn hidden"
+              type="button"
+              aria-label="Clear search"
+              title="Clear"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+                <path d="M18 6 6 18"></path>
+                <path d="m6 6 12 12"></path>
+              </svg>
+            </button>
+          </div>
+          <button id="searchSubmitBtn" class="vf-search-btn" type="submit">
+            <span>Search</span>
+          </button>
+        </form>
+
+        <div id="searchValidation" class="vf-search-validation hidden" role="alert" aria-live="assertive"></div>
+
+        <p id="searchHint" class="vf-search-hint">
+          Searches Open Food Facts for an exact product record (GTIN-8, UPC-A, EAN-13, GTIN-14).
+        </p>
+      </section>
+
+      <!-- 5–10. Dynamic Content Area -->
+      <main id="content" class="vf-content">
+        <div id="statusMsg" class="vf-status-panel" role="status" aria-live="polite">
+          <div class="vf-skeleton-card" aria-hidden="true">
+            <div class="vf-skeleton-head">
+              <div class="vf-skeleton vf-skel-ring"></div>
+              <div class="vf-skeleton-lines">
+                <div class="vf-skeleton vf-skel-title"></div>
+                <div class="vf-skeleton vf-skel-sub"></div>
+                <div class="vf-skeleton vf-skel-chip"></div>
+              </div>
+            </div>
+            <div class="vf-skeleton vf-skel-bar"></div>
+          </div>
+          <p id="statusText" class="vf-status-text">Scanning current page...</p>
+        </div>
+
+        <section id="searchResults" class="vf-search-results hidden" aria-label="Similar product discovery results"></section>
+        <section id="reportCard" class="vf-report hidden" aria-label="Product analysis report"></section>
+        <section id="extendedDiscovery" class="vf-extended-discovery hidden" aria-label="Extended similar product discovery"></section>
+      </main>
+
+      <!-- 11. Collapsible Three-Tier System Explanation -->
+      <section class="vf-how-wrap" aria-label="How VeriFood finds ingredients">
+        <details id="howItWorksDetails" class="vf-how-card">
+          <summary class="vf-how-summary">
+            <div class="vf-how-summary-left">
+              <span class="vf-how-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m12 2 9 4.5-9 4.5-9-4.5L12 2Z"></path>
+                  <path d="m3 12 9 4.5 9-4.5"></path>
+                  <path d="m3 17.5 9 4.5 9-4.5"></path>
+                </svg>
+              </span>
+              <span class="vf-how-title">How VeriFood Finds Ingredients</span>
+            </div>
+            <div class="vf-how-summary-right">
+              <span class="vf-how-tag">3 Tiers</span>
+              <svg class="vf-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m6 9 6 6 6-6"></path>
+              </svg>
+            </div>
+          </summary>
+
+          <div class="vf-how-body">
+            <p class="vf-how-intro">
+              VeriFood combines up to three sources depending on what is available. Not every product requires all three tiers.
+            </p>
+
+            <ol class="vf-tier-steps">
+              <li class="vf-tier-step">
+                <div class="vf-tier-marker vf-tier-1" aria-hidden="true">1</div>
+                <div class="vf-tier-content">
+                  <div class="vf-tier-head">
+                    <span class="vf-tier-name">Tier 1: Retailer Page Extraction</span>
+                    <span class="vf-tier-source vf-source-retailer">Source: Retailer website</span>
+                  </div>
+                  <p class="vf-tier-desc">
+                    Reads the ingredient information directly from the product page you are viewing.
+                  </p>
+                  <p class="vf-tier-note">
+                    Retailer-declared information may be incomplete or outdated.
+                  </p>
+                </div>
+              </li>
+
+              <li class="vf-tier-step">
+                <div class="vf-tier-marker vf-tier-2" aria-hidden="true">2</div>
+                <div class="vf-tier-content">
+                  <div class="vf-tier-head">
+                    <span class="vf-tier-name">Tier 2: Exact Barcode Match</span>
+                    <span class="vf-tier-source vf-source-off">Source: Open Food Facts</span>
+                  </div>
+                  <p class="vf-tier-desc">
+                    Uses the product's barcode to find its corresponding record in Open Food Facts.
+                  </p>
+                  <p class="vf-tier-note">
+                    Runs even when Tier 1 finds ingredients to enrich provenance and enable source comparison. Crowdsourced database — not independent laboratory verification.
+                  </p>
+                </div>
+              </li>
+
+              <li class="vf-tier-step">
+                <div class="vf-tier-marker vf-tier-3" aria-hidden="true">3</div>
+                <div class="vf-tier-content">
+                  <div class="vf-tier-head">
+                    <span class="vf-tier-name">Tier 3: Similar Product Discovery</span>
+                    <span class="vf-tier-source vf-source-est">Source: Open Food Facts</span>
+                  </div>
+                  <p class="vf-tier-desc">
+                    If no reliable exact record is available, searches for similar products using product names and attributes.
+                  </p>
+                  <p class="vf-tier-note">
+                    User-initiated fallback only — never runs automatically during passive browsing. Results are unverified estimates and may not share the exact formulation.
+                  </p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </details>
+      </section>
+      <!-- 12. Informational Disclaimer Footer -->
+      <footer class="vf-footer">
+        <p id="legalDisclaimer" class="vf-disclaimer"></p>
+        <div class="vf-footer-meta">
+          <span>Sources: Active Retailer Page &amp; Open Food Facts</span>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
