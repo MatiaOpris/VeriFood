@@ -1,0 +1,1186 @@
+{
+  "datasetVersion": "0.3.0",
+  "description": "80 labelled Tier 3 entity resolution benchmark cases across 17 strata and 6 languages (EN, DE, FR, ES, IT, RO), covering retrieval + ranking, product families, parent vs consumer brands, and similar-ingredient traps.",
+  "cases": [
+    {
+      "caseId": "EXACT-01",
+      "stratum": "exact_match",
+      "language": "en",
+      "market": "EU",
+      "retailerListing": { "title": "Oatly Oat Drink Barista Edition 1L", "brand": "Oatly", "url": "https://shop.eu/oatly", "ingredientsText": "Water, oats 10%, rapeseed oil, dipotassium phosphate, calcium carbonate, salt" },
+      "candidatePool": [
+        { "code": "7394376616501", "product_name": "Oat Drink Barista Edition", "brands": "Oatly", "quantity": "1 L", "categories_tags": ["en:oat-milks"], "countries_tags": ["en:germany", "en:sweden"], "ingredients_text": "Water, oats 10%, rapeseed oil, dipotassium phosphate, calcium carbonate, salt" },
+        { "code": "7394376616228", "product_name": "Oat Drink Organic", "brands": "Oatly", "quantity": "1 L", "categories_tags": ["en:oat-milks"], "labels_tags": ["en:eu-organic"], "countries_tags": ["en:germany"], "ingredients_text": "Water, organic oats 10%, sea salt" }
+      ],
+      "expectedOutcome": "match_exact",
+      "acceptableBarcodes": ["7394376616501"]
+    },
+    {
+      "caseId": "EXACT-02",
+      "stratum": "exact_match",
+      "language": "en",
+      "market": "UK",
+      "retailerListing": { "title": "Kerrygold Pure Irish Butter Salted 250g", "brand": "Kerrygold", "url": "https://tesco.co.uk/kerrygold" },
+      "candidatePool": [
+        { "code": "5000165024014", "product_name": "Pure Irish Butter Salted", "brands": "Kerrygold", "quantity": "250 g", "categories_tags": ["en:butters"], "countries_tags": ["en:united-kingdom", "en:ireland"], "ingredients_text": "Milk, salt" },
+        { "code": "5011038139780", "product_name": "Pure Irish Butter Unsalted", "brands": "Kerrygold", "quantity": "250 g", "categories_tags": ["en:butters"], "countries_tags": ["en:united-kingdom"], "ingredients_text": "Milk" }
+      ],
+      "expectedOutcome": "match_exact",
+      "acceptableBarcodes": ["5000165024014"]
+    },
+    {
+      "caseId": "EXACT-03",
+      "stratum": "exact_match",
+      "language": "en",
+      "market": "US",
+      "retailerListing": { "title": "Horizon Organic Whole Milk 64 fl oz", "brand": "Horizon Organic", "url": "https://www.walmart.com/ip/horizon" },
+      "candidatePool": [
+        { "code": "0742365264450", "product_name": "Organic Whole Milk", "brands": "Horizon Organic", "quantity": "1.89 L", "categories_tags": ["en:whole-milks"], "labels_tags": ["en:usda-organic"], "countries_tags": ["en:united-states"], "ingredients_text": "Organic grade A milk, vitamin D3" },
+        { "code": "0742365006753", "product_name": "Organic 2% Milk", "brands": "Horizon Organic", "quantity": "1.89 L", "categories_tags": ["en:milks"], "labels_tags": ["en:usda-organic"], "countries_tags": ["en:united-states"] }
+      ],
+      "expectedOutcome": "match_exact",
+      "acceptableBarcodes": ["0742365264450"]
+    },
+    {
+      "caseId": "EXACT-04",
+      "stratum": "exact_match",
+      "language": "fr",
+      "market": "EU",
+      "retailerListing": { "title": "Bonneterre Comté AOP Bio 200g", "brand": "Bonneterre", "url": "https://carrefour.fr/comte" },
+      "candidatePool": [
+        { "code": "3396410243869", "product_name": "Comté AOP Bio", "brands": "Bonneterre", "quantity": "200 g", "categories_tags": ["en:cheeses"], "labels_tags": ["en:eu-organic", "en:pdo"], "countries_tags": ["en:france"], "ingredients_text": "Lait cru de vache, sel, ferments lactiques, présure" }
+      ],
+      "expectedOutcome": "match_exact",
+      "acceptableBarcodes": ["3396410243869"]
+    },
+    {
+      "caseId": "EXACT-05",
+      "stratum": "exact_match",
+      "language": "en",
+      "market": "EU",
+      "retailerListing": { "title": "Alpro Almond Drink Unsweetened 1L", "brand": "Alpro", "url": "https://ah.nl/alpro" },
+      "candidatePool": [
+        { "code": "5411188112709", "product_name": "Almond Drink Unsweetened", "brands": "Alpro", "quantity": "1 L", "categories_tags": ["en:almond-milks"], "countries_tags": ["en:netherlands", "en:france"], "ingredients_text": "Water, almond 2.3%, calcium carbonate, sea salt" },
+        { "code": "5411188110835", "product_name": "Almond Drink Sweetened", "brands": "Alpro", "quantity": "1 L", "categories_tags": ["en:almond-milks"], "countries_tags": ["en:netherlands"], "ingredients_text": "Water, almond 2.3%, sugar, sea salt" }
+      ],
+      "expectedOutcome": "match_exact",
+      "acceptableBarcodes": ["5411188112709"]
+    },
+    {
+      "caseId": "EXACT-06",
+      "stratum": "exact_match",
+      "language": "en",
+      "market": "US",
+      "retailerListing": { "title": "Barilla Classic Spaghetti Pasta 16 oz", "brand": "Barilla", "url": "https://target.com/barilla" },
+      "candidatePool": [
+        { "code": "0076808280081", "product_name": "Classic Spaghetti Pasta", "brands": "Barilla", "quantity": "454 g", "categories_tags": ["en:pastas"], "countries_tags": ["en:united-states"], "ingredients_text": "Semolina wheat flour" },
+        { "code": "0076808002010", "product_name": "Basilico Tomato Sauce", "brands": "Barilla", "quantity": "680 g", "categories_tags": ["en:tomato-sauces"], "countries_tags": ["en:united-states"] }
+      ],
+      "expectedOutcome": "match_exact",
+      "acceptableBarcodes": ["0076808280081"]
+    },
+    {
+      "caseId": "EXACT-07",
+      "stratum": "exact_match",
+      "language": "de",
+      "market": "EU",
+      "retailerListing": { "title": "Alnatura Bio Haferdrink Natur 1L", "brand": "Alnatura", "url": "https://rewe.de/alnatura" },
+      "candidatePool": [
+        { "code": "4104420055919", "product_name": "Bio Haferdrink Natur", "brands": "Alnatura", "quantity": "1 L", "categories_tags": ["en:oat-milks"], "labels_tags": ["en:eu-organic"], "countries_tags": ["en:germany"], "ingredients_text": "Wasser, Hafer 11%, Sonnenblumenöl, Meersalz" }
+      ],
+      "expectedOutcome": "match_exact",
+      "acceptableBarcodes": ["4104420055919"]
+    },
+    {
+      "caseId": "EXACT-08",
+      "stratum": "exact_match",
+      "language": "it",
+      "market": "EU",
+      "retailerListing": { "title": "Monini Olio Extra Vergine di Oliva Classico 1L", "brand": "Monini", "url": "https://esselunga.it/monini" },
+      "candidatePool": [
+        { "code": "8005510001051", "product_name": "Olio Extra Vergine di Oliva Classico", "brands": "Monini", "quantity": "1 L", "categories_tags": ["en:olive-oils"], "countries_tags": ["en:italy"], "ingredients_text": "Olio extravergine di oliva" }
+      ],
+      "expectedOutcome": "match_exact",
+      "acceptableBarcodes": ["8005510001051"]
+    },
+    {
+      "caseId": "MULTI-01",
+      "stratum": "multilingual_match",
+      "language": "de",
+      "market": "EU",
+      "retailerListing": { "title": "Oatly Haferdrink Barista 1L", "brand": "Oatly", "url": "https://rewe.de/oatly-barista", "ingredientsText": "Wasser, Hafer 10%, Rapsöl, Dikaliumphosphat, Salz" },
+      "candidatePool": [
+        { "code": "7394376616501", "product_name": "Oat Drink Barista Edition", "brands": "Oatly", "quantity": "1 L", "categories_tags": ["en:oat-milks"], "countries_tags": ["en:germany", "en:sweden"], "ingredients_text": "Water, oats 10%, rapeseed oil, dipotassium phosphate, salt" }
+      ],
+      "expectedOutcome": "match_exact",
+      "acceptableBarcodes": ["7394376616501"]
+    },
+    {
+      "caseId": "MULTI-02",
+      "stratum": "multilingual_match",
+      "language": "fr",
+      "market": "EU",
+      "retailerListing": { "title": "Oatly Boisson Avoine Barista 1L", "brand": "Oatly", "url": "https://carrefour.fr/oatly-barista" },
+      "candidatePool": [
+        { "code": "7394376616501", "product_name": "Oat Drink Barista Edition", "brands": "Oatly", "quantity": "1 L", "categories_tags": ["en:oat-milks"], "countries_tags": ["en:france", "en:sweden"] }
+      ],
+      "expectedOutcome": "match_exact",
+      "acceptableBarcodes": ["7394376616501"]
+    },
+    {
+      "caseId": "MULTI-03",
+      "stratum": "multilingual_match",
+      "language": "ro",
+      "market": "EU",
+      "retailerListing": { "title": "Oatly Băutură de Ovăz Barista 1L", "brand": "Oatly", "url": "https://mega-image.ro/oatly" },
+      "candidatePool": [
+        { "code": "7394376616501", "product_name": "Oat Drink Barista Edition", "brands": "Oatly", "quantity": "1 L", "categories_tags": ["en:oat-milks"], "countries_tags": ["en:romania", "en:sweden"] }
+      ],
+      "expectedOutcome": "match_exact",
+      "acceptableBarcodes": ["7394376616501"]
+    },
+    {
+      "caseId": "MULTI-04",
+      "stratum": "multilingual_match",
+      "language": "es",
+      "market": "EU",
+      "retailerListing": { "title": "Alpro Bebida de Almendras Sin Azúcar 1L", "brand": "Alpro", "url": "https://mercadona.es/alpro" },
+      "candidatePool": [
+        { "code": "5411188112709", "product_name": "Almond Drink Unsweetened", "brands": "Alpro", "quantity": "1 L", "categories_tags": ["en:almond-milks"], "countries_tags": ["en:spain", "en:france"] }
+      ],
+      "expectedOutcome": "match_exact",
+      "acceptableBarcodes": ["5411188112709"]
+    },
+    {
+      "caseId": "MULTI-05",
+      "stratum": "multilingual_match",
+      "language": "it",
+      "market": "EU",
+      "retailerListing": { "title": "Alpro Bevanda alla Mandorla Senza Zuccheri 1L", "brand": "Alpro", "url": "https://coop.it/alpro" },
+      "candidatePool": [
+        { "code": "5411188112709", "product_name": "Almond Drink Unsweetened", "brands": "Alpro", "quantity": "1 L", "categories_tags": ["en:almond-milks"], "countries_tags": ["en:italy"] }
+      ],
+      "expectedOutcome": "match_exact",
+      "acceptableBarcodes": ["5411188112709"]
+    },
+    {
+      "caseId": "MULTI-06",
+      "stratum": "multilingual_match",
+      "language": "de",
+      "market": "EU",
+      "retailerListing": { "title": "Kerrygold Irische Butter Gesalzen 250g", "brand": "Kerrygold", "url": "https://edeka.de/kerrygold" },
+      "candidatePool": [
+        { "code": "5000165024014", "product_name": "Pure Irish Butter Salted", "brands": "Kerrygold", "quantity": "250 g", "categories_tags": ["en:butters"], "countries_tags": ["en:germany", "en:ireland"] }
+      ],
+      "expectedOutcome": "match_exact",
+      "acceptableBarcodes": ["5000165024014"]
+    },
+    {
+      "caseId": "MULTI-07",
+      "stratum": "multilingual_match",
+      "language": "fr",
+      "market": "EU",
+      "retailerListing": { "title": "Alpro Boisson Soja Vanille 1L", "brand": "Alpro", "url": "https://auchan.fr/alpro-soja" },
+      "candidatePool": [
+        { "code": "5411188081425", "product_name": "Soya Drink Vanilla", "brands": "Alpro", "quantity": "1 L", "categories_tags": ["en:soy-milks"], "countries_tags": ["en:france"] }
+      ],
+      "expectedOutcome": "match_exact",
+      "acceptableBarcodes": ["5411188081425"]
+    },
+    {
+      "caseId": "MULTI-08",
+      "stratum": "multilingual_match",
+      "language": "ro",
+      "market": "EU",
+      "retailerListing": { "title": "Alpro Băutură de Migdale Fără Zahăr 1L", "brand": "Alpro", "url": "https://carrefour.ro/alpro" },
+      "candidatePool": [
+        { "code": "5411188112709", "product_name": "Almond Drink Unsweetened", "brands": "Alpro", "quantity": "1 L", "categories_tags": ["en:almond-milks"], "countries_tags": ["en:romania"] }
+      ],
+      "expectedOutcome": "match_exact",
+      "acceptableBarcodes": ["5411188112709"]
+    },
+    {
+      "caseId": "PKG-01",
+      "stratum": "same_product_different_package",
+      "language": "en",
+      "market": "EU",
+      "retailerListing": { "title": "Oatly Oat Drink Barista Edition 500ml", "brand": "Oatly", "url": "https://shop.de/oatly-500" },
+      "candidatePool": [
+        { "code": "7394376616501", "product_name": "Oat Drink Barista Edition", "brands": "Oatly", "quantity": "1 L", "categories_tags": ["en:oat-milks"], "countries_tags": ["en:germany"] }
+      ],
+      "expectedOutcome": "match_exact",
+      "acceptableBarcodes": ["7394376616501"]
+    },
+    {
+      "caseId": "PKG-02",
+      "stratum": "same_product_different_package",
+      "language": "en",
+      "market": "UK",
+      "retailerListing": { "title": "Oatly Oat Drink Barista Edition 6 x 1L", "brand": "Oatly", "url": "https://ocado.co.uk/oatly-6pack" },
+      "candidatePool": [
+        { "code": "7394376616501", "product_name": "Oat Drink Barista Edition", "brands": "Oatly", "quantity": "1 L", "categories_tags": ["en:oat-milks"], "countries_tags": ["en:united-kingdom"] }
+      ],
+      "expectedOutcome": "match_exact",
+      "acceptableBarcodes": ["7394376616501"]
+    },
+    {
+      "caseId": "PKG-03",
+      "stratum": "same_product_different_package",
+      "language": "en",
+      "market": "US",
+      "retailerListing": { "title": "Kerrygold Pure Irish Butter Salted 16 oz", "brand": "Kerrygold", "url": "https://walmart.com/kerrygold-16" },
+      "candidatePool": [
+        { "code": "0767707001708", "product_name": "Pure Irish Butter Salted", "brands": "Kerrygold", "quantity": "8 oz", "categories_tags": ["en:butters"], "countries_tags": ["en:united-states"] }
+      ],
+      "expectedOutcome": "match_exact",
+      "acceptableBarcodes": ["0767707001708"]
+    },
+    {
+      "caseId": "PKG-04",
+      "stratum": "same_product_different_package",
+      "language": "fr",
+      "market": "EU",
+      "retailerListing": { "title": "Nutella Pâte à Tartiner Noisettes 750g", "brand": "Ferrero", "url": "https://carrefour.fr/nutella" },
+      "candidatePool": [
+        { "code": "3017620422003", "product_name": "Nutella Pâte à Tartiner Noisettes", "brands": "Ferrero", "quantity": "400 g", "categories_tags": ["en:hazelnut-spreads"], "countries_tags": ["en:france"] }
+      ],
+      "expectedOutcome": "match_exact",
+      "acceptableBarcodes": ["3017620422003"]
+    },
+    {
+      "caseId": "PKG-05",
+      "stratum": "same_product_different_package",
+      "language": "de",
+      "market": "EU",
+      "retailerListing": { "title": "Barilla Spaghetti Pasta 1kg", "brand": "Barilla", "url": "https://rewe.de/barilla" },
+      "candidatePool": [
+        { "code": "8076800195057", "product_name": "Spaghetti Pasta", "brands": "Barilla", "quantity": "500 g", "categories_tags": ["en:pastas"], "countries_tags": ["en:germany"] }
+      ],
+      "expectedOutcome": "match_exact",
+      "acceptableBarcodes": ["8076800195057"]
+    },
+    {
+      "caseId": "BASE-01",
+      "stratum": "different_base_ingredient",
+      "language": "en",
+      "market": "EU",
+      "retailerListing": { "title": "Alpro Oat Drink Barista 1L", "brand": "Alpro", "url": "https://shop.de/alpro-oat" },
+      "candidatePool": [
+        { "code": "5411188119098", "product_name": "Almond Drink Barista", "brands": "Alpro", "quantity": "1 L", "categories_tags": ["en:almond-milks"], "countries_tags": ["en:germany"] }
+      ],
+      "expectedOutcome": "reject_all",
+      "acceptableBarcodes": []
+    },
+    {
+      "caseId": "BASE-02",
+      "stratum": "different_base_ingredient",
+      "language": "en",
+      "market": "UK",
+      "retailerListing": { "title": "Alpro Soy Drink Unsweetened 1L", "brand": "Alpro", "url": "https://tesco.co.uk/alpro-soy" },
+      "candidatePool": [
+        { "code": "5411188112709", "product_name": "Almond Drink Unsweetened", "brands": "Alpro", "quantity": "1 L", "categories_tags": ["en:almond-milks"], "countries_tags": ["en:united-kingdom"] }
+      ],
+      "expectedOutcome": "reject_all",
+      "acceptableBarcodes": []
+    },
+    {
+      "caseId": "BASE-03",
+      "stratum": "different_base_ingredient",
+      "language": "de",
+      "market": "EU",
+      "retailerListing": { "title": "Alnatura Bio Reisdrink Natur 1L", "brand": "Alnatura", "url": "https://rewe.de/reisdrink" },
+      "candidatePool": [
+        { "code": "4104420055919", "product_name": "Bio Haferdrink Natur", "brands": "Alnatura", "quantity": "1 L", "categories_tags": ["en:oat-milks"], "countries_tags": ["en:germany"] }
+      ],
+      "expectedOutcome": "reject_all",
+      "acceptableBarcodes": []
+    },
+    {
+      "caseId": "BASE-04",
+      "stratum": "different_base_ingredient",
+      "language": "en",
+      "market": "US",
+      "retailerListing": { "title": "Organic Valley Grass-Fed Beef Steak 1 lb", "brand": "Organic Valley", "url": "https://wholefoodsmarket.com/beef" },
+      "candidatePool": [
+        { "code": "0093966001112", "product_name": "Organic Pork Chop", "brands": "Organic Valley", "quantity": "454 g", "countries_tags": ["en:united-states"] }
+      ],
+      "expectedOutcome": "reject_all",
+      "acceptableBarcodes": []
+    },
+    {
+      "caseId": "BASE-05",
+      "stratum": "different_base_ingredient",
+      "language": "fr",
+      "market": "EU",
+      "retailerListing": { "title": "Bjorg Boisson Coco Bio 1L", "brand": "Bjorg", "url": "https://carrefour.fr/bjorg-coco" },
+      "candidatePool": [
+        { "code": "3229820129488", "product_name": "Boisson Avoine Bio", "brands": "Bjorg", "quantity": "1 L", "categories_tags": ["en:oat-milks"], "countries_tags": ["en:france"] }
+      ],
+      "expectedOutcome": "reject_all",
+      "acceptableBarcodes": []
+    },
+    {
+      "caseId": "BASE-06",
+      "stratum": "different_base_ingredient",
+      "language": "en",
+      "market": "US",
+      "retailerListing": { "title": "Perdue Organic Chicken Breast 16 oz", "brand": "Perdue", "url": "https://target.com/chicken" },
+      "candidatePool": [
+        { "code": "0072745001116", "product_name": "Organic Turkey Breast", "brands": "Perdue", "quantity": "454 g", "countries_tags": ["en:united-states"] }
+      ],
+      "expectedOutcome": "reject_all",
+      "acceptableBarcodes": []
+    },
+    {
+      "caseId": "FORM-01",
+      "stratum": "different_formulation",
+      "language": "en",
+      "market": "EU",
+      "retailerListing": { "title": "Oatly Oat Drink Barista 1L", "brand": "Oatly", "url": "https://shop.de/barista" },
+      "candidatePool": [
+        { "code": "7394376616303", "product_name": "Oat Drink Light", "brands": "Oatly", "quantity": "1 L", "categories_tags": ["en:oat-milks"], "countries_tags": ["en:germany"] }
+      ],
+      "expectedOutcome": "match_family",
+      "acceptableBarcodes": ["7394376616303"],
+      "expectedMaxClassification": "Possible Candidate"
+    },
+    {
+      "caseId": "FORM-02",
+      "stratum": "different_formulation",
+      "language": "en",
+      "market": "EU",
+      "retailerListing": { "title": "Oatly Oat Drink Chocolate 1L", "brand": "Oatly", "url": "https://shop.de/choco" },
+      "candidatePool": [
+        { "code": "7394376616501", "product_name": "Oat Drink Vanilla", "brands": "Oatly", "quantity": "1 L", "categories_tags": ["en:oat-milks"], "countries_tags": ["en:germany"] }
+      ],
+      "expectedOutcome": "reject_all",
+      "acceptableBarcodes": []
+    },
+    {
+      "caseId": "FORM-03",
+      "stratum": "different_formulation",
+      "language": "en",
+      "market": "UK",
+      "retailerListing": { "title": "Kerrygold Pure Irish Butter Salted 250g", "brand": "Kerrygold", "url": "https://tesco.co.uk/salted" },
+      "candidatePool": [
+        { "code": "5011038139780", "product_name": "Pure Irish Butter Unsalted", "brands": "Kerrygold", "quantity": "250 g", "categories_tags": ["en:butters"], "countries_tags": ["en:united-kingdom"] }
+      ],
+      "expectedOutcome": "reject_all",
+      "acceptableBarcodes": []
+    },
+    {
+      "caseId": "FORM-04",
+      "stratum": "different_formulation",
+      "language": "en",
+      "market": "US",
+      "retailerListing": { "title": "Chobani Greek Yogurt Strawberry 5.3 oz", "brand": "Chobani", "url": "https://walmart.com/chobani-str" },
+      "candidatePool": [
+        { "code": "0894700010045", "product_name": "Greek Yogurt Vanilla", "brands": "Chobani", "quantity": "150 g", "categories_tags": ["en:yogurts"], "countries_tags": ["en:united-states"] }
+      ],
+      "expectedOutcome": "reject_all",
+      "acceptableBarcodes": []
+    },
+    {
+      "caseId": "FORM-05",
+      "stratum": "different_formulation",
+      "language": "en",
+      "market": "EU",
+      "retailerListing": { "title": "Oatly Oat Drink 1L", "brand": "Oatly", "url": "https://shop.de/oatly-generic" },
+      "candidatePool": [
+        { "code": "7394376616228", "product_name": "Oat Drink Organic", "brands": "Oatly", "quantity": "1 L", "categories_tags": ["en:oat-milks"], "labels_tags": ["en:eu-organic"], "countries_tags": ["en:germany"] }
+      ],
+      "expectedOutcome": "match_family",
+      "acceptableBarcodes": ["7394376616228"],
+      "expectedMaxClassification": "Possible Candidate"
+    },
+    {
+      "caseId": "FORM-06",
+      "stratum": "different_formulation",
+      "language": "fr",
+      "market": "EU",
+      "retailerListing": { "title": "Lavazza Espresso Decaf Coffee 250g", "brand": "Lavazza", "url": "https://carrefour.fr/lavazza-decaf" },
+      "candidatePool": [
+        { "code": "8000070012345", "product_name": "Espresso Decaf Coffee", "brands": "Lavazza", "quantity": "250 g", "countries_tags": ["en:france"] }
+      ],
+      "expectedOutcome": "match_exact",
+      "acceptableBarcodes": ["8000070012345"]
+    },
+    {
+      "caseId": "SUGAR-01",
+      "stratum": "sugar_free_vs_regular",
+      "language": "en",
+      "market": "EU",
+      "retailerListing": { "title": "Alpro Almond Drink Unsweetened 1L", "brand": "Alpro", "url": "https://shop.de/alpro-unsweet" },
+      "candidatePool": [
+        { "code": "5411188110835", "product_name": "Almond Drink Sweetened", "brands": "Alpro", "quantity": "1 L", "categories_tags": ["en:almond-milks"], "countries_tags": ["en:germany"] }
+      ],
+      "expectedOutcome": "reject_all",
+      "acceptableBarcodes": []
+    },
+    {
+      "caseId": "SUGAR-02",
+      "stratum": "sugar_free_vs_regular",
+      "language": "de",
+      "market": "EU",
+      "retailerListing": { "title": "Alpro Sojadrink Ohne Zucker 1L", "brand": "Alpro", "url": "https://rewe.de/soja-ohne-zucker" },
+      "candidatePool": [
+        { "code": "5411188081499", "product_name": "Sojadrink Gesüßt", "brands": "Alpro", "quantity": "1 L", "categories_tags": ["en:soy-milks"], "countries_tags": ["en:germany"] }
+      ],
+      "expectedOutcome": "reject_all",
+      "acceptableBarcodes": []
+    },
+    {
+      "caseId": "SUGAR-03",
+      "stratum": "sugar_free_vs_regular",
+      "language": "fr",
+      "market": "EU",
+      "retailerListing": { "title": "Bjorg Boisson Amande Sans Sucres Ajoutés 1L", "brand": "Bjorg", "url": "https://carrefour.fr/bjorg-sans-sucre" },
+      "candidatePool": [
+        { "code": "3229820794501", "product_name": "Boisson Amande Sucré", "brands": "Bjorg", "quantity": "1 L", "categories_tags": ["en:almond-milks"], "countries_tags": ["en:france"] }
+      ],
+      "expectedOutcome": "reject_all",
+      "acceptableBarcodes": []
+    },
+    {
+      "caseId": "SUGAR-04",
+      "stratum": "sugar_free_vs_regular",
+      "language": "es",
+      "market": "EU",
+      "retailerListing": { "title": "Alpro Bebida de Avena Sin Azúcar 1L", "brand": "Alpro", "url": "https://carrefour.es/alpro" },
+      "candidatePool": [
+        { "code": "5411188115557", "product_name": "Bebida de Avena Azucarado", "brands": "Alpro", "quantity": "1 L", "categories_tags": ["en:oat-milks"], "countries_tags": ["en:spain"] }
+      ],
+      "expectedOutcome": "reject_all",
+      "acceptableBarcodes": []
+    },
+    {
+      "caseId": "SUGAR-05",
+      "stratum": "sugar_free_vs_regular",
+      "language": "ro",
+      "market": "EU",
+      "retailerListing": { "title": "Alpro Băutură de Migdale Fără Zahăr 1L", "brand": "Alpro", "url": "https://mega-image.ro/alpro" },
+      "candidatePool": [
+        { "code": "5411188110835", "product_name": "Băutură de Migdale Îndulcit", "brands": "Alpro", "quantity": "1 L", "categories_tags": ["en:almond-milks"], "countries_tags": ["en:romania"] }
+      ],
+      "expectedOutcome": "reject_all",
+      "acceptableBarcodes": []
+    },
+    {
+      "caseId": "SUGAR-06",
+      "stratum": "sugar_free_vs_regular",
+      "language": "en",
+      "market": "US",
+      "retailerListing": { "title": "Silk Almond Milk Zero Sugar 64 fl oz", "brand": "Silk", "url": "https://walmart.com/silk" },
+      "candidatePool": [
+        { "code": "0025293001008", "product_name": "Almond Milk Sweetened", "brands": "Silk", "quantity": "1.89 L", "categories_tags": ["en:almond-milks"], "countries_tags": ["en:united-states"] }
+      ],
+      "expectedOutcome": "reject_all",
+      "acceptableBarcodes": []
+    },
+    {
+      "caseId": "BRAND-01",
+      "stratum": "same_brand_different_product",
+      "language": "en",
+      "market": "EU",
+      "retailerListing": { "title": "Alpro Oat Drink Original 1L", "brand": "Alpro", "url": "https://shop.de/alpro-drink" },
+      "candidatePool": [
+        { "code": "5411188130000", "product_name": "Oat Yogurt Original", "brands": "Alpro", "quantity": "400 g", "categories_tags": ["en:yogurts"], "countries_tags": ["en:germany"] }
+      ],
+      "expectedOutcome": "reject_all",
+      "acceptableBarcodes": []
+    },
+    {
+      "caseId": "BRAND-02",
+      "stratum": "same_brand_different_product",
+      "language": "en",
+      "market": "US",
+      "retailerListing": { "title": "Barilla Spaghetti Pasta 16 oz", "brand": "Barilla", "url": "https://walmart.com/barilla-pasta" },
+      "candidatePool": [
+        { "code": "0076808002010", "product_name": "Basil Pesto Sauce", "brands": "Barilla", "quantity": "190 g", "categories_tags": ["en:sauces"], "countries_tags": ["en:united-states"] }
+      ],
+      "expectedOutcome": "reject_all",
+      "acceptableBarcodes": []
+    },
+    {
+      "caseId": "BRAND-03",
+      "stratum": "same_brand_different_product",
+      "language": "en",
+      "market": "UK",
+      "retailerListing": { "title": "Kerrygold Irish Cheddar Cheese 200g", "brand": "Kerrygold", "url": "https://tesco.co.uk/kerrygold-cheese" },
+      "candidatePool": [
+        { "code": "5000165024014", "product_name": "Pure Irish Butter", "brands": "Kerrygold", "quantity": "250 g", "categories_tags": ["en:butters"], "countries_tags": ["en:united-kingdom"] }
+      ],
+      "expectedOutcome": "reject_all",
+      "acceptableBarcodes": []
+    },
+    {
+      "caseId": "BRAND-04",
+      "stratum": "same_brand_different_product",
+      "language": "it",
+      "market": "EU",
+      "retailerListing": { "title": "Monini Olio Extra Vergine di Oliva 1L", "brand": "Monini", "url": "https://coop.it/monini-oil" },
+      "candidatePool": [
+        { "code": "8005510009996", "product_name": "Olive Verdi Denocciolate", "brands": "Monini", "quantity": "200 g", "categories_tags": ["en:olives"], "countries_tags": ["en:italy"] }
+      ],
+      "expectedOutcome": "reject_all",
+      "acceptableBarcodes": []
+    },
+    {
+      "caseId": "BRAND-05",
+      "stratum": "same_brand_different_product",
+      "language": "de",
+      "market": "EU",
+      "retailerListing": { "title": "Alnatura Bio Weizenmehl 1kg", "brand": "Alnatura", "url": "https://rewe.de/alnatura-mehl" },
+      "candidatePool": [
+        { "code": "4104420099999", "product_name": "Bio Weizenbrot", "brands": "Alnatura", "quantity": "500 g", "categories_tags": ["en:breads"], "countries_tags": ["en:germany"] }
+      ],
+      "expectedOutcome": "reject_all",
+      "acceptableBarcodes": []
+    },
+    {
+      "caseId": "BRAND-06",
+      "stratum": "same_brand_different_product",
+      "language": "fr",
+      "market": "EU",
+      "retailerListing": { "title": "Bonne Maman Confiture Fraise 370g", "brand": "Bonne Maman", "url": "https://carrefour.fr/bm-jam" },
+      "candidatePool": [
+        { "code": "3608580750001", "product_name": "Biscuits Fraise", "brands": "Bonne Maman", "quantity": "150 g", "categories_tags": ["en:biscuits"], "countries_tags": ["en:france"] }
+      ],
+      "expectedOutcome": "reject_all",
+      "acceptableBarcodes": []
+    },
+    {
+      "caseId": "MKT-01",
+      "stratum": "different_markets",
+      "language": "en",
+      "market": "US",
+      "retailerListing": { "title": "Oatly Oat Drink Barista Edition 32 fl oz", "brand": "Oatly", "explicitMarket": "united states", "url": "https://wholefoodsmarket.com/oatly" },
+      "candidatePool": [
+        { "code": "7394376616501", "product_name": "Oat Drink Barista Edition", "brands": "Oatly", "quantity": "1 L", "categories_tags": ["en:oat-milks"], "countries_tags": ["en:sweden", "en:germany"] }
+      ],
+      "expectedOutcome": "match_family",
+      "acceptableBarcodes": ["7394376616501"],
+      "expectedMaxClassification": "Possible Candidate"
+    },
+    {
+      "caseId": "MKT-02",
+      "stratum": "different_markets",
+      "language": "en",
+      "market": "US",
+      "retailerListing": { "title": "Kerrygold Pure Irish Butter Salted 8 oz", "brand": "Kerrygold", "url": "https://walmart.com/kerrygold" },
+      "candidatePool": [
+        { "code": "5000165024014", "product_name": "Pure Irish Butter Salted", "brands": "Kerrygold", "quantity": "250 g", "categories_tags": ["en:butters"], "countries_tags": ["en:ireland", "en:united-kingdom"] }
+      ],
+      "expectedOutcome": "match_exact",
+      "acceptableBarcodes": ["5000165024014"]
+    },
+    {
+      "caseId": "MKT-03",
+      "stratum": "different_markets",
+      "language": "en",
+      "market": "UK",
+      "retailerListing": { "title": "Barilla Spaghetti Pasta 500g", "brand": "Barilla", "explicitMarket": "united kingdom", "url": "https://tesco.co.uk/barilla" },
+      "candidatePool": [
+        { "code": "0076808280081", "product_name": "Spaghetti Pasta", "brands": "Barilla", "quantity": "454 g", "categories_tags": ["en:pastas"], "countries_tags": ["en:united-states"] }
+      ],
+      "expectedOutcome": "match_family",
+      "acceptableBarcodes": ["0076808280081"],
+      "expectedMaxClassification": "Possible Candidate"
+    },
+    {
+      "caseId": "MKT-04",
+      "stratum": "different_markets",
+      "language": "fr",
+      "market": "EU",
+      "retailerListing": { "title": "Nutella Pâte à Tartiner 400g", "brand": "Ferrero", "explicitMarket": "france", "url": "https://carrefour.fr/nutella" },
+      "candidatePool": [
+        { "code": "0009800800056", "product_name": "Nutella Hazelnut Spread", "brands": "Ferrero", "quantity": "370 g", "categories_tags": ["en:hazelnut-spreads"], "countries_tags": ["en:united-states"] }
+      ],
+      "expectedOutcome": "match_family",
+      "acceptableBarcodes": ["0009800800056"],
+      "expectedMaxClassification": "Possible Candidate"
+    },
+    {
+      "caseId": "MKT-05",
+      "stratum": "different_markets",
+      "language": "de",
+      "market": "EU",
+      "retailerListing": { "title": "Alpro Mandeldrink Ungesüßt 1L", "brand": "Alpro", "url": "https://rewe.de/alpro" },
+      "candidatePool": [
+        { "code": "5411188112709", "product_name": "Almond Drink Unsweetened", "brands": "Alpro", "quantity": "1 L", "categories_tags": ["en:almond-milks"], "countries_tags": ["en:france"] }
+      ],
+      "expectedOutcome": "match_exact",
+      "acceptableBarcodes": ["5411188112709"]
+    },
+    {
+      "caseId": "NOING-01",
+      "stratum": "missing_off_ingredients",
+      "language": "en",
+      "market": "EU",
+      "retailerListing": { "title": "Oatly Oat Drink Barista Edition 1L", "brand": "Oatly", "url": "https://shop.de/oatly" },
+      "candidatePool": [
+        { "code": "7394376616501", "product_name": "Oat Drink Barista Edition", "brands": "Oatly", "quantity": "1 L", "categories_tags": ["en:oat-milks"], "countries_tags": ["en:germany"] },
+        { "code": "5411188119098", "product_name": "Almond Drink Barista", "brands": "Alpro", "quantity": "1 L", "categories_tags": ["en:almond-milks"], "countries_tags": ["en:germany"], "ingredients_text": "Water, almond 2.5%" }
+      ],
+      "expectedOutcome": "match_exact",
+      "acceptableBarcodes": ["7394376616501"]
+    },
+    {
+      "caseId": "NOING-02",
+      "stratum": "missing_off_ingredients",
+      "language": "en",
+      "market": "US",
+      "retailerListing": { "title": "Horizon Organic Whole Milk 64 fl oz", "brand": "Horizon Organic", "url": "https://walmart.com/horizon" },
+      "candidatePool": [
+        { "code": "0742365264450", "product_name": "Organic Whole Milk", "brands": "Horizon Organic", "quantity": "1.89 L", "categories_tags": ["en:whole-milks"], "labels_tags": ["en:usda-organic"], "countries_tags": ["en:united-states"] }
+      ],
+      "expectedOutcome": "match_exact",
+      "acceptableBarcodes": ["0742365264450"]
+    },
+    {
+      "caseId": "NOING-03",
+      "stratum": "missing_off_ingredients",
+      "language": "fr",
+      "market": "EU",
+      "retailerListing": { "title": "Bonneterre Comté AOP Bio 200g", "brand": "Bonneterre", "url": "https://carrefour.fr/comte" },
+      "candidatePool": [
+        { "code": "3396410243869", "product_name": "Comté AOP Bio", "brands": "Bonneterre", "quantity": "200 g", "categories_tags": ["en:cheeses"], "labels_tags": ["en:eu-organic"], "countries_tags": ["en:france"] }
+      ],
+      "expectedOutcome": "match_exact",
+      "acceptableBarcodes": ["3396410243869"]
+    },
+    {
+      "caseId": "NOING-04",
+      "stratum": "missing_off_ingredients",
+      "language": "de",
+      "market": "EU",
+      "retailerListing": { "title": "Alnatura Bio Haferdrink Natur 1L", "brand": "Alnatura", "url": "https://rewe.de/hafer" },
+      "candidatePool": [
+        { "code": "4104420055919", "product_name": "Bio Haferdrink Natur", "brands": "Alnatura", "quantity": "1 L", "categories_tags": ["en:oat-milks"], "labels_tags": ["en:eu-organic"], "countries_tags": ["en:germany"] }
+      ],
+      "expectedOutcome": "match_exact",
+      "acceptableBarcodes": ["4104420055919"]
+    },
+    {
+      "caseId": "NOISY-01",
+      "stratum": "incomplete_or_noisy_off",
+      "language": "en",
+      "market": "EU",
+      "retailerListing": { "title": "Oatly Oat Drink Barista 1L", "brand": "Oatly", "url": "https://shop.de/oatly" },
+      "candidatePool": [
+        { "code": "9999000000001", "product_name": "Oat Drink", "brands": "", "categories_tags": [] }
+      ],
+      "expectedOutcome": "match_family",
+      "acceptableBarcodes": ["9999000000001"],
+      "expectedMaxClassification": "Possible Candidate"
+    },
+    {
+      "caseId": "NOISY-02",
+      "stratum": "incomplete_or_noisy_off",
+      "language": "en",
+      "market": "US",
+      "retailerListing": { "title": "Organic Valley Grass-Fed Milk 64 oz", "brand": "Organic Valley", "url": "https://walmart.com/ov" },
+      "candidatePool": [
+        { "code": "9999000000002", "product_name": "Milk", "brands": "", "categories_tags": [] }
+      ],
+      "expectedOutcome": "reject_all",
+      "acceptableBarcodes": []
+    },
+    {
+      "caseId": "NOISY-03",
+      "stratum": "incomplete_or_noisy_off",
+      "language": "en",
+      "market": "EU",
+      "retailerListing": { "title": "Alpro Oat Drink 1L", "brand": "Alpro", "url": "https://shop.de/alpro-ambig" },
+      "candidatePool": [
+        { "code": "5411188111111", "product_name": "Oat Drink Original", "brands": "Alpro", "quantity": "1 L", "categories_tags": ["en:oat-milks"], "countries_tags": ["en:germany"] },
+        { "code": "5411188111112", "product_name": "Oat Drink Barista", "brands": "Alpro", "quantity": "1 L", "categories_tags": ["en:oat-milks"], "countries_tags": ["en:germany"] }
+      ],
+      "expectedOutcome": "match_family",
+      "acceptableBarcodes": ["5411188111111", "5411188111112"],
+      "expectedMaxClassification": "Possible Candidate"
+    },
+    {
+      "caseId": "NOISY-04",
+      "stratum": "incomplete_or_noisy_off",
+      "language": "de",
+      "market": "EU",
+      "retailerListing": { "title": "Oatly Haferdrink Barista 1L", "brand": "Oatly", "url": "https://rewe.de/oatly" },
+      "candidatePool": [
+        { "code": "7394376616501", "product_name": "Oatly Haferdrink Barista", "brands": "", "quantity": "1 L", "categories_tags": ["en:oat-milks"], "countries_tags": ["en:germany"] }
+      ],
+      "expectedOutcome": "match_family",
+      "acceptableBarcodes": ["7394376616501"],
+      "expectedMaxClassification": "Possible Candidate"
+    },
+    {
+      "caseId": "NOISY-05",
+      "stratum": "incomplete_or_noisy_off",
+      "language": "en",
+      "market": "EU",
+      "retailerListing": { "title": "Special Mystery Milk 1L", "brand": "MysteryBrand", "url": "https://shop.eu/milk" },
+      "candidatePool": [
+        { "code": "9999000000005", "product_name": "Special Mystery Milk", "brands": "OtherBrand", "quantity": "1 L" }
+      ],
+      "expectedOutcome": "reject_all",
+      "acceptableBarcodes": []
+    },
+    {
+      "caseId": "NEG-01",
+      "stratum": "unmatched_true_negative",
+      "language": "en",
+      "market": "US",
+      "retailerListing": { "title": "Local Farm Artisanal Wildflower Honey 12 oz", "brand": "Sunny Creek Apiary", "url": "https://wholefoodsmarket.com/honey" },
+      "candidatePool": [
+        { "code": "7394376616501", "product_name": "Oat Drink Barista Edition", "brands": "Oatly", "quantity": "1 L", "categories_tags": ["en:oat-milks"] },
+        { "code": "3017620422003", "product_name": "Nutella", "brands": "Ferrero", "quantity": "400 g", "categories_tags": ["en:hazelnut-spreads"] }
+      ],
+      "expectedOutcome": "reject_all",
+      "acceptableBarcodes": []
+    },
+    {
+      "caseId": "NEG-02",
+      "stratum": "unmatched_true_negative",
+      "language": "de",
+      "market": "EU",
+      "retailerListing": { "title": "Rewe Bio Dinkelbrot 500g", "brand": "Rewe Bio", "url": "https://rewe.de/brot" },
+      "candidatePool": [
+        { "code": "4104420055919", "product_name": "Bio Haferdrink Natur", "brands": "Alnatura", "quantity": "1 L", "categories_tags": ["en:oat-milks"] }
+      ],
+      "expectedOutcome": "reject_all",
+      "acceptableBarcodes": []
+    },
+    {
+      "caseId": "NEG-03",
+      "stratum": "unmatched_true_negative",
+      "language": "fr",
+      "market": "EU",
+      "retailerListing": { "title": "Monoprix Yaourt Nature Bio 4x125g", "brand": "Monoprix", "url": "https://monoprix.fr/yaourt" },
+      "candidatePool": [
+        { "code": "3396410243869", "product_name": "Comté AOP Bio", "brands": "Bonneterre", "quantity": "200 g", "categories_tags": ["en:cheeses"] }
+      ],
+      "expectedOutcome": "reject_all",
+      "acceptableBarcodes": []
+    },
+    {
+      "caseId": "NEG-04",
+      "stratum": "unmatched_true_negative",
+      "language": "ro",
+      "market": "EU",
+      "retailerListing": { "title": "Napolact Lapte Bătut 330g", "brand": "Napolact", "url": "https://carrefour.ro/napolact" },
+      "candidatePool": [
+        { "code": "5000165024014", "product_name": "Pure Irish Butter Salted", "brands": "Kerrygold", "quantity": "250 g", "categories_tags": ["en:butters"] }
+      ],
+      "expectedOutcome": "reject_all",
+      "acceptableBarcodes": []
+    },
+    {
+      "caseId": "NEG-05",
+      "stratum": "unmatched_true_negative",
+      "language": "es",
+      "market": "EU",
+      "retailerListing": { "title": "Hacendado Aceitunas Verdes 350g", "brand": "Hacendado", "url": "https://mercadona.es/aceitunas" },
+      "candidatePool": [
+        { "code": "8005510001051", "product_name": "Olio Extra Vergine di Oliva", "brands": "Monini", "quantity": "1 L", "categories_tags": ["en:olive-oils"] }
+      ],
+      "expectedOutcome": "reject_all",
+      "acceptableBarcodes": []
+    },
+    {
+      "caseId": "NEG-06",
+      "stratum": "unmatched_true_negative",
+      "language": "en",
+      "market": "UK",
+      "retailerListing": { "title": "Waitrose Duchy Organic Smoked Salmon 100g", "brand": "Waitrose", "url": "https://waitrose.co.uk/salmon" },
+      "candidatePool": [
+        { "code": "0076808280081", "product_name": "Classic Spaghetti Pasta", "brands": "Barilla", "quantity": "454 g", "categories_tags": ["en:pastas"] }
+      ],
+      "expectedOutcome": "reject_all",
+      "acceptableBarcodes": []
+    },
+    {
+      "caseId": "FAM-01",
+      "stratum": "same_brand_different_family",
+      "language": "ro",
+      "market": "EU",
+      "retailerListing": {
+        "title": "Biscuiti cu ciocolata Nutella, 193 g",
+        "brand": "Nutella",
+        "url": "https://www.auchan.ro/biscuiti-cu-ciocolata-nutella-193-g/p",
+        "ingredientsText": "Crema tartinabila cu alune de padure si cacao 40% (zahar, ulei de palmier, alune de padure 13%, lapte praf degresat, cacao), faina de grau"
+      },
+      "candidatePool": [
+        {
+          "code": "80177128",
+          "product_name": "Nutella Hazelnut Spread With Cocoa",
+          "brands": "Nutella, Ferrero",
+          "brands_tags": ["nutella", "ferrero"],
+          "quantity": "400 g",
+          "categories_tags": ["en:breakfasts", "en:spreads", "en:sweet-spreads", "fr:pates-a-tartiner", "en:chocolate-spreads", "en:hazelnut-spreads"],
+          "countries_tags": ["en:france", "en:united-kingdom"],
+          "ingredients_text": "sugar, vegetable oil, hazelnuts 13%, fat-reduced cocoa 7.4%, skimmed milk powder"
+        },
+        {
+          "code": "8000500400807",
+          "product_name": "nutella biscuits",
+          "brands": "Nutella",
+          "brands_tags": ["nutella"],
+          "quantity": "193 g",
+          "categories_tags": ["en:snacks", "en:sweet-snacks", "en:biscuits-and-cakes", "en:biscuits-and-crackers", "en:biscuits"],
+          "countries_tags": ["en:australia", "en:new-zealand"]
+        }
+      ],
+      "expectedOutcome": "match_family",
+      "acceptableBarcodes": ["8000500400807"],
+      "expectedMaxClassification": "Possible Candidate"
+    },
+    {
+      "caseId": "FAM-02",
+      "stratum": "same_brand_different_family",
+      "language": "ro",
+      "market": "EU",
+      "retailerListing": {
+        "title": "Crema tartinabila cu alune de padure si cacao Nutella",
+        "brand": "Nutella",
+        "url": "https://www.auchan.ro/crema-tartinabila-nutella/p"
+      },
+      "candidatePool": [
+        {
+          "code": "8000500400807",
+          "product_name": "nutella biscuits",
+          "brands": "Nutella",
+          "brands_tags": ["nutella"],
+          "quantity": "193 g",
+          "categories_tags": ["en:snacks", "en:sweet-snacks", "en:biscuits-and-cakes", "en:biscuits"]
+        },
+        {
+          "code": "80177128",
+          "product_name": "Nutella Hazelnut Spread With Cocoa",
+          "brands": "Nutella, Ferrero",
+          "brands_tags": ["nutella", "ferrero"],
+          "quantity": "400 g",
+          "categories_tags": ["en:spreads", "en:sweet-spreads", "en:chocolate-spreads", "en:hazelnut-spreads"]
+        }
+      ],
+      "expectedOutcome": "match_exact",
+      "acceptableBarcodes": ["80177128"]
+    },
+    {
+      "caseId": "FAM-03",
+      "stratum": "same_brand_different_family",
+      "language": "ro",
+      "market": "EU",
+      "retailerListing": {
+        "title": "Biscuiti cu ciocolata Nutella, 193 g",
+        "brand": "Nutella",
+        "url": "https://www.auchan.ro/biscuiti-cu-ciocolata-nutella-193-g/p"
+      },
+      "candidatePool": [
+        {
+          "code": "80177128",
+          "product_name": "Nutella Hazelnut Spread With Cocoa",
+          "brands": "Nutella, Ferrero",
+          "quantity": "400 g",
+          "categories_tags": ["en:spreads", "en:hazelnut-spreads", "en:chocolate-spreads"]
+        }
+      ],
+      "expectedOutcome": "reject_all",
+      "acceptableBarcodes": []
+    },
+    {
+      "caseId": "FAM-04",
+      "stratum": "same_brand_different_family",
+      "language": "en",
+      "market": "EU",
+      "retailerListing": {
+        "title": "Milka Chocolate Bar 100g",
+        "brand": "Milka",
+        "url": "https://rewe.de/milka-bar"
+      },
+      "candidatePool": [
+        {
+          "code": "7622210449283",
+          "product_name": "Milka Chocolate Biscuits",
+          "brands": "Milka, Mondelez",
+          "quantity": "150 g",
+          "categories_tags": ["en:biscuits", "en:chocolate-biscuits"]
+        }
+      ],
+      "expectedOutcome": "reject_all",
+      "acceptableBarcodes": []
+    },
+    {
+      "caseId": "TYPE-01",
+      "stratum": "same_brand_different_type",
+      "language": "en",
+      "market": "EU",
+      "retailerListing": {
+        "title": "Nutella Chocolate Biscuits",
+        "brand": "Nutella",
+        "url": "https://shop.eu/nutella-biscuits"
+      },
+      "candidatePool": [
+        {
+          "code": "8000500227848",
+          "product_name": "Nutella B-ready Wafers",
+          "brands": "Ferrero, Nutella",
+          "quantity": "132 g",
+          "categories_tags": ["en:snacks", "en:wafers"]
+        },
+        {
+          "code": "8000500400807",
+          "product_name": "nutella biscuits",
+          "brands": "Nutella",
+          "quantity": "193 g",
+          "categories_tags": ["en:snacks", "en:biscuits-and-cakes", "en:biscuits"]
+        }
+      ],
+      "expectedOutcome": "match_family",
+      "acceptableBarcodes": ["8000500400807"],
+      "expectedMaxClassification": "Possible Candidate"
+    },
+    {
+      "caseId": "TYPE-02",
+      "stratum": "same_brand_different_type",
+      "language": "en",
+      "market": "US",
+      "retailerListing": {
+        "title": "Oreo Chocolate Cookies 14 oz",
+        "brand": "Oreo",
+        "url": "https://walmart.com/oreo-cookies"
+      },
+      "candidatePool": [
+        {
+          "code": "0044000009991",
+          "product_name": "Oreo Chocolate Ice Cream",
+          "brands": "Oreo, Mondelez",
+          "quantity": "473 ml",
+          "categories_tags": ["en:ice-creams"]
+        }
+      ],
+      "expectedOutcome": "reject_all",
+      "acceptableBarcodes": []
+    },
+    {
+      "caseId": "MULTI-09",
+      "stratum": "multilingual_match",
+      "language": "fr",
+      "market": "EU",
+      "retailerListing": {
+        "title": "Biscuits au chocolat Nutella 193g",
+        "brand": "Nutella",
+        "url": "https://carrefour.fr/nutella-biscuits"
+      },
+      "candidatePool": [
+        {
+          "code": "80177128",
+          "product_name": "Nutella Hazelnut Spread With Cocoa",
+          "brands": "Nutella, Ferrero",
+          "quantity": "400 g",
+          "categories_tags": ["en:spreads", "en:hazelnut-spreads"]
+        },
+        {
+          "code": "8000500400807",
+          "product_name": "nutella biscuits",
+          "brands": "Nutella",
+          "quantity": "193 g",
+          "categories_tags": ["en:biscuits"]
+        }
+      ],
+      "expectedOutcome": "match_family",
+      "acceptableBarcodes": ["8000500400807"],
+      "expectedMaxClassification": "Possible Candidate"
+    },
+    {
+      "caseId": "MULTI-10",
+      "stratum": "multilingual_match",
+      "language": "de",
+      "market": "EU",
+      "retailerListing": {
+        "title": "Nutella Schokoladenkekse 193g",
+        "brand": "Nutella",
+        "url": "https://rewe.de/nutella-kekse"
+      },
+      "candidatePool": [
+        {
+          "code": "80177128",
+          "product_name": "Nutella Hazelnut Spread With Cocoa",
+          "brands": "Nutella, Ferrero",
+          "quantity": "400 g",
+          "categories_tags": ["en:spreads", "en:hazelnut-spreads"]
+        },
+        {
+          "code": "8000500400807",
+          "product_name": "nutella biscuits",
+          "brands": "Nutella",
+          "quantity": "193 g",
+          "categories_tags": ["en:biscuits"]
+        }
+      ],
+      "expectedOutcome": "match_family",
+      "acceptableBarcodes": ["8000500400807"],
+      "expectedMaxClassification": "Possible Candidate"
+    },
+    {
+      "caseId": "MULTI-11",
+      "stratum": "multilingual_match",
+      "language": "it",
+      "market": "EU",
+      "retailerListing": {
+        "title": "Biscotti al cioccolato Nutella 193g",
+        "brand": "Nutella",
+        "url": "https://esselunga.it/nutella-biscotti"
+      },
+      "candidatePool": [
+        {
+          "code": "8000500400807",
+          "product_name": "nutella biscuits",
+          "brands": "Nutella",
+          "quantity": "193 g",
+          "categories_tags": ["en:biscuits"]
+        }
+      ],
+      "expectedOutcome": "match_family",
+      "acceptableBarcodes": ["8000500400807"],
+      "expectedMaxClassification": "Possible Candidate"
+    },
+    {
+      "caseId": "MULTI-12",
+      "stratum": "multilingual_match",
+      "language": "es",
+      "market": "EU",
+      "retailerListing": {
+        "title": "Galletas de chocolate Nutella 193g",
+        "brand": "Nutella",
+        "url": "https://mercadona.es/nutella-galletas"
+      },
+      "candidatePool": [
+        {
+          "code": "8000500400807",
+          "product_name": "nutella biscuits",
+          "brands": "Nutella",
+          "quantity": "193 g",
+          "categories_tags": ["en:biscuits"]
+        }
+      ],
+      "expectedOutcome": "match_family",
+      "acceptableBarcodes": ["8000500400807"],
+      "expectedMaxClassification": "Possible Candidate"
+    },
+    {
+      "caseId": "PARENT-01",
+      "stratum": "parent_vs_consumer_brand",
+      "language": "ro",
+      "market": "EU",
+      "retailerListing": {
+        "title": "Crema tartinabila cu alune de padure si cacao Nutella 400g",
+        "brand": "Nutella",
+        "url": "https://auchan.ro/nutella-400"
+      },
+      "candidatePool": [
+        {
+          "code": "3017620422003",
+          "product_name": "Nutella Hazelnut Spread With Cocoa",
+          "brands": "Ferrero",
+          "brands_tags": ["ferrero"],
+          "quantity": "400 g",
+          "categories_tags": ["en:spreads", "en:hazelnut-spreads", "en:chocolate-spreads"],
+          "countries_tags": ["en:france", "en:romania"]
+        }
+      ],
+      "expectedOutcome": "match_exact",
+      "acceptableBarcodes": ["3017620422003"]
+    },
+    {
+      "caseId": "PARENT-02",
+      "stratum": "parent_vs_consumer_brand",
+      "language": "en",
+      "market": "EU",
+      "retailerListing": {
+        "title": "Alpro Oat Drink Barista 1L",
+        "brand": "Alpro",
+        "url": "https://shop.de/alpro-barista"
+      },
+      "candidatePool": [
+        {
+          "code": "5411188124702",
+          "product_name": "Alpro Oat Drink Barista",
+          "brands": "Danone, Alpro",
+          "brands_tags": ["danone", "alpro"],
+          "quantity": "1 L",
+          "categories_tags": ["en:oat-milks"],
+          "countries_tags": ["en:germany"]
+        }
+      ],
+      "expectedOutcome": "match_exact",
+      "acceptableBarcodes": ["5411188124702"]
+    },
+    {
+      "caseId": "PARENT-03",
+      "stratum": "parent_vs_consumer_brand",
+      "language": "en",
+      "market": "EU",
+      "retailerListing": {
+        "title": "Nutella Biscuits 193g",
+        "brand": "Nutella",
+        "url": "https://shop.eu/nutella-biscuits"
+      },
+      "candidatePool": [
+        {
+          "code": "8000500999999",
+          "product_name": "Kinder Biscuits",
+          "brands": "Kinder",
+          "quantity": "128 g",
+          "categories_tags": ["en:biscuits"]
+        }
+      ],
+      "expectedOutcome": "reject_all",
+      "acceptableBarcodes": []
+    },
+    {
+      "caseId": "INCOMP-01",
+      "stratum": "incomplete_or_noisy_off",
+      "language": "ro",
+      "market": "EU",
+      "retailerListing": {
+        "title": "Biscuiti cu ciocolata Nutella, 193 g",
+        "brand": "Nutella",
+        "url": "https://auchan.ro/nutella-biscuiti"
+      },
+      "candidatePool": [
+        {
+          "code": "3017620422003",
+          "product_name": "Nutella",
+          "brands": "Ferrero",
+          "categories_tags": ["en:hazelnut-spreads"]
+        }
+      ],
+      "expectedOutcome": "reject_all",
+      "acceptableBarcodes": []
+    },
+    {
+      "caseId": "SIMING-01",
+      "stratum": "similar_ingredients_different_identity",
+      "language": "ro",
+      "market": "EU",
+      "retailerListing": {
+        "title": "Lapte de ovaz Alpro 1L",
+        "brand": "Alpro",
+        "url": "https://mega-image.ro/alpro-ovaz",
+        "ingredientsText": "Apa, ovaz 10%, ulei de floarea soarelui, sare de mare"
+      },
+      "candidatePool": [
+        {
+          "code": "5411188130000",
+          "product_name": "Alpro Oat Yogurt",
+          "brands": "Alpro",
+          "quantity": "400 g",
+          "categories_tags": ["en:yogurts"],
+          "ingredients_text": "Water, oats 10%, sunflower oil, sea salt, yogurt cultures"
+        }
+      ],
+      "expectedOutcome": "reject_all",
+      "acceptableBarcodes": []
+    }
+  ]
+}

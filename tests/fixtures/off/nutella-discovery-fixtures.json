@@ -1,0 +1,132 @@
+{
+  "_fixtureMeta": {
+    "description": "Deterministic Open Food Facts product fixtures for Tier 3 multilingual retrieval and ranking regression tests. Mirrors live OFF v3/search field schemas.",
+    "capturedDate": "2026-12-17"
+  },
+  "products": {
+    "nutellaBiscuits193g": {
+      "code": "8000500400807",
+      "product_name": "nutella biscuits",
+      "product_name_en": "nutella biscuits",
+      "generic_name": "",
+      "brands": "Nutella",
+      "brands_tags": ["nutella"],
+      "quantity": "193 g",
+      "categories_tags": [
+        "en:snacks",
+        "en:sweet-snacks",
+        "en:biscuits-and-cakes",
+        "en:biscuits-and-crackers",
+        "en:biscuits"
+      ],
+      "countries_tags": ["en:australia", "en:new-zealand"],
+      "labels_tags": [],
+      "ingredients_text": "",
+      "url": "https://world.openfoodfacts.org/product/8000500400807/nutella-biscuits"
+    },
+    "nutellaBiscuits166g": {
+      "code": "8000500310397",
+      "product_name": "Nutella biscuits",
+      "brands": "Nutella, Ferrero, Nutella biscuits",
+      "brands_tags": ["nutella", "ferrero", "nutella-biscuits"],
+      "quantity": "166 g",
+      "categories_tags": [
+        "en:snacks",
+        "en:sweet-snacks",
+        "en:biscuits-and-cakes",
+        "en:biscuits-and-crackers",
+        "en:biscuits"
+      ],
+      "countries_tags": ["en:belgium", "en:netherlands"],
+      "labels_tags": []
+    },
+    "nutellaBiscuits304g": {
+      "code": "8000500310427",
+      "product_name": "Biscuits NUTELLA Biscuits Noisettes et Cacao x22 - 304g",
+      "brands": "Ferrero Technical Services Srl, Nutella biscuits",
+      "brands_tags": ["ferrero-technical-services-srl", "nutella-biscuits"],
+      "quantity": "304 g",
+      "categories_tags": [
+        "en:snacks",
+        "en:sweet-snacks",
+        "en:biscuits-and-cakes",
+        "en:biscuits-and-crackers",
+        "en:biscuits",
+        "en:biscuits-cookies-shelf-stable"
+      ],
+      "countries_tags": ["en:france", "en:italy"],
+      "labels_tags": [],
+      "ingredients_text": "Pâte à tartiner aux noisettes et au cacao 40%, farine de froment, graisses végétales, sucre de canne, lactose, son de blé, lait en poudre, sel."
+    },
+    "nutellaBReadyWafer": {
+      "code": "8000500227848",
+      "product_name": "Nutella B-ready Wafer Bar",
+      "brands": "Ferrero, Nutella",
+      "brands_tags": ["ferrero", "nutella"],
+      "quantity": "132 g",
+      "categories_tags": [
+        "en:snacks",
+        "en:sweet-snacks",
+        "en:wafers"
+      ],
+      "countries_tags": ["en:france", "en:germany"],
+      "labels_tags": [],
+      "ingredients_text": "Hazelnut spread with cocoa 81.5%, wheat flour, baker's yeast."
+    },
+    "nutellaSpreadCocoa": {
+      "code": "80177128",
+      "product_name": "Nutella Hazelnut Spread With Cocoa",
+      "product_name_en": "Nutella Hazelnut Spread With Cocoa",
+      "generic_name": "",
+      "brands": "Nutella, Ferrero",
+      "brands_tags": ["nutella", "ferrero"],
+      "quantity": "400 g",
+      "categories_tags": [
+        "en:breakfasts",
+        "en:spreads",
+        "en:sweet-spreads",
+        "fr:pates-a-tartiner",
+        "en:chocolate-spreads",
+        "en:hazelnut-spreads",
+        "en:cocoa-and-hazelnuts-spreads"
+      ],
+      "countries_tags": [
+        "en:france",
+        "en:ireland",
+        "en:morocco",
+        "en:spain",
+        "en:switzerland",
+        "en:united-kingdom"
+      ],
+      "labels_tags": ["en:no-preservatives"],
+      "ingredients_text": "sugar, vegetable oil, hazelnuts 13%, fat-reduced cocoa 7,4%, skimmed milk powder 6,6%( milk ), whey powder, emulsifier ( soya lecithin), vanillin",
+      "url": "https://world.openfoodfacts.org/product/80177128/nutella-hazelnut-spread-with-cocoa"
+    },
+    "nutellaSpreadParentOnly": {
+      "code": "3017620422003",
+      "product_name": "Nutella",
+      "brands": "Ferrero",
+      "brands_tags": ["ferrero"],
+      "quantity": "400 g",
+      "categories_tags": [
+        "en:spreads",
+        "en:sweet-spreads",
+        "en:hazelnut-spreads",
+        "en:chocolate-spreads"
+      ],
+      "countries_tags": ["en:france", "en:romania"],
+      "labels_tags": [],
+      "ingredients_text": "Sugar, palm oil, hazelnuts 13%, skimmed milk powder 8.7%, fat-reduced cocoa 7.4%."
+    },
+    "otherBrandChocolateBiscuits": {
+      "code": "7622210449283",
+      "product_name": "Milka Choco Biscuits",
+      "brands": "Milka, Mondelez",
+      "brands_tags": ["milka", "mondelez"],
+      "quantity": "150 g",
+      "categories_tags": ["en:biscuits", "en:chocolate-biscuits"],
+      "countries_tags": ["en:romania", "en:germany"],
+      "labels_tags": []
+    }
+  }
+}

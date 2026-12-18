@@ -1,0 +1,92 @@
+{
+  "_fixtureMeta": {
+    "endpoint": "GET /api/v3/product/7394376616501",
+    "apiVersion": "v3",
+    "capturedDate": "2026-12-17",
+    "description": "OFF v3 success envelope with nested structured product.ingredients[], mixed percentage sources, and additives"
+  },
+  "code": "7394376616501",
+  "status": "success",
+  "warnings": [],
+  "product": {
+    "code": "7394376616501",
+    "product_name": "Oat Drink Barista Edition",
+    "brands": "Oatly",
+    "quantity": "1 L",
+    "categories_tags": ["en:plant-based-foods-and-beverages", "en:plant-based-milk-alternatives", "en:oat-milks"],
+    "countries_tags": ["en:sweden", "en:germany", "en:france", "en:united-kingdom"],
+    "origins": "Sweden",
+    "origins_tags": ["en:sweden"],
+    "manufacturing_places": "Landskrona, Sweden",
+    "labels_tags": ["en:vegan"],
+    "nova_group": 3,
+    "ecoscore_grade": "a",
+    "last_modified_t": 1730000000,
+    "ingredients_text": "Oat base (water, oats 10%), rapeseed oil, acidity regulator (dipotassium phosphate), calcium carbonate, salt, vitamins (D2, riboflavin, B12).",
+    "ingredients": [
+      {
+        "id": "en:oat-base",
+        "text": "Oat base",
+        "percent_estimate": 92.5,
+        "has_sub_ingredients": "yes",
+        "vegan": "yes",
+        "vegetarian": "yes",
+        "ingredients": [
+          {
+            "id": "en:water",
+            "text": "water",
+            "percent_estimate": 82.5,
+            "vegan": "yes",
+            "vegetarian": "yes"
+          },
+          {
+            "id": "en:oat",
+            "text": "oats 10%",
+            "percent": 10,
+            "percent_estimate": 10,
+            "vegan": "yes",
+            "vegetarian": "yes"
+          }
+        ]
+      },
+      {
+        "id": "en:rapeseed-oil",
+        "text": "rapeseed oil",
+        "percent_estimate": 3.0,
+        "from_palm_oil": "no",
+        "vegan": "yes"
+      },
+      {
+        "id": "en:e340ii",
+        "text": "dipotassium phosphate",
+        "percent_estimate": 0.4,
+        "vegan": "yes"
+      },
+      {
+        "id": "en:e170",
+        "text": "calcium carbonate",
+        "percent_estimate": 0.3
+      },
+      {
+        "id": "en:salt",
+        "text": "salt",
+        "percent_estimate": 0.1
+      },
+      {
+        "id": "en:vitamin-d2",
+        "text": "vitamin D2",
+        "percent_estimate": 0.01
+      },
+      {
+        "id": "en:e101",
+        "text": "riboflavin",
+        "percent_estimate": 0.01
+      },
+      {
+        "id": "en:vitamin-b12",
+        "text": "vitamin B12",
+        "percent_estimate": 0.01
+      }
+    ]
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "_fixtureMeta": {
+    "endpoint": "GET https://search.openfoodfacts.org/search?q=nutella+biscuits&page_size=25",
+    "apiVersion": "search_a_licious",
+    "capturedDate": "2026-12-18",
+    "note": "Recorded subset of actual live Search-a-licious JSON response for q=nutella+biscuits"
+  },
+  "count": 24,
+  "page": 1,
+  "page_size": 25,
+  "hits": [
+    {
+      "code": "8000500390306",
+      "product_name": "nutella biscuits",
+      "product_name_en": "nutella biscuits",
+      "generic_name": "",
+      "brands": ["xx:nutella"],
+      "categories": [
+        "en:snacks",
+        "en:sweet-snacks",
+        "en:biscuits-and-cakes",
+        "en:biscuits-and-crackers",
+        "en:biscuits",
+        "en:chocolate-biscuits"
+      ],
+      "countries": ["en:bulgaria", "en:morocco", "en:netherlands", "en:romania", "en:switzerland"],
+      "labels": [],
+      "quantity": "193.2g",
+      "ingredients_text": "Pâte à tartiner aux noisettes et au cacao (Nutella) (40%), farine de blé, sucre.",
+      "last_modified_t": 1768718013
+    },
+    {
+      "code": "8000500400807",
+      "product_name": "nutella biscuits",
+      "product_name_en": "nutella biscuits",
+      "generic_name": "",
+      "brands": ["xx:nutella"],
+      "categories": [
+        "en:snacks",
+        "en:sweet-snacks",
+        "en:biscuits-and-cakes",
+        "en:biscuits"
+      ],
+      "countries": ["en:australia", "en:new-zealand"],
+      "labels": [],
+      "quantity": "193 g",
+      "product_quantity": 193,
+      "product_quantity_unit": "g",
+      "ingredients_text": "",
+      "last_modified_t": 1768718013
+    },
+    {
+      "code": "8000500310397",
+      "product_name": "Nutella biscuits",
+      "product_name_en": "Nutella biscuits",
+      "generic_name": "",
+      "brands": ["xx:nutella", "xx:Ferrero", "xx:Nutella biscuits"],
+      "categories": [
+        "en:snacks",
+        "en:sweet-snacks",
+        "en:biscuits-and-cakes",
+        "en:biscuits"
+      ],
+      "countries": ["en:belgium", "en:netherlands"],
+      "labels": [],
+      "quantity": "166 g",
+      "last_modified_t": 1768718000
+    }
+  ]
+}

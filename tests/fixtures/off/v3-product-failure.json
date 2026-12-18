@@ -1,0 +1,18 @@
+{
+  "_fixtureMeta": {
+    "endpoint": "GET /api/v3/product/0000000000017",
+    "apiVersion": "v3",
+    "capturedDate": "2026-12-17",
+    "description": "OFF v3 failure envelope for unknown barcode"
+  },
+  "code": "0000000000017",
+  "status": "failure",
+  "errors": [
+    {
+      "message": {
+        "id": "product_not_found",
+        "name": "Product not found"
+      }
+    }
+  ]
+}

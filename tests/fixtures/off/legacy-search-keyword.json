@@ -1,0 +1,28 @@
+{
+  "_fixtureMeta": {
+    "endpoint": "GET /cgi/search.pl?search_terms=oatly+barista&search_simple=1&action=process&json=1",
+    "apiVersion": "legacy_cgi",
+    "capturedDate": "2026-12-17"
+  },
+  "count": 2,
+  "products": [
+    {
+      "code": "7394376616501",
+      "product_name": "Oat Drink Barista Edition",
+      "brands": "Oatly",
+      "quantity": "1 L",
+      "categories_tags": ["en:oat-milks"],
+      "countries_tags": ["en:germany", "en:sweden"],
+      "ingredients_text": "Water, oats 10%, rapeseed oil, dipotassium phosphate, calcium carbonate, salt."
+    },
+    {
+      "code": "5411188119098",
+      "product_name": "Barista Almond Drink",
+      "brands": "Alpro",
+      "quantity": "1 L",
+      "categories_tags": ["en:almond-milks"],
+      "countries_tags": ["en:germany", "en:france"],
+      "ingredients_text": "Water, almond 2.5%, sugar, dipotassium phosphate, sea salt."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "_fixtureMeta": {
+    "endpoint": "GET /api/v2/search?brands_tags=oatly&categories_tags_en=oat-milks",
+    "apiVersion": "v2",
+    "capturedDate": "2026-12-17"
+  },
+  "count": 2,
+  "page": 1,
+  "page_size": 15,
+  "products": [
+    {
+      "code": "7394376616501",
+      "product_name": "Oat Drink Barista Edition",
+      "brands": "Oatly",
+      "quantity": "1 L",
+      "categories_tags": ["en:oat-milks"],
+      "countries_tags": ["en:germany", "en:france", "en:sweden"],
+      "ingredients_text": "Water, oats 10%, rapeseed oil, dipotassium phosphate, calcium carbonate, salt."
+    },
+    {
+      "code": "7394376616228",
+      "product_name": "Oat Drink Organic",
+      "brands": "Oatly",
+      "quantity": "1 L",
+      "categories_tags": ["en:oat-milks"],
+      "labels_tags": ["en:eu-organic"],
+      "countries_tags": ["en:germany", "en:sweden"],
+      "ingredients_text": "Water, organic oats 10%, sea salt."
+    }
+  ]
+}
